@@ -4,7 +4,7 @@
 
 int main(int argumentscount, char *arguments[])
 {
-    char linee[4096];
+    char buffer[4096];
 
     //arguments[0] is the name of the  program so the files starts from 1
     for (int number = 1; number < argumentscount; number++) {
@@ -18,8 +18,8 @@ int main(int argumentscount, char *arguments[])
 
 
         //reads one line when it is its turn until the file ends
-        while (fgets(linee, sizeof(linee), file) != NULL) {
-            printf("%s", linee);
+        while (fgets(buffer, sizeof(buffer), file) != NULL) {
+            printf("%s", buffer);
         }
 
         fclose(file);
