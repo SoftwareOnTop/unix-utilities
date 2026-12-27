@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// returns 1 if the term is somewhere in the line, otherwise 0
+
 int contains(char *linee, char *term) //returns 1 if the term is somewhere and otherwise it give 0 back
 {
     // tries every position of the line as the starting point
@@ -48,7 +48,7 @@ int main(int argumentscount, char *arguments[])
     // no files given, so read what the user types or pipes in
     if (argumentscount == 2) {
         search(stdin, arguments[1]);
-        return 0; //no files give
+        return 0;
      }
 
 
